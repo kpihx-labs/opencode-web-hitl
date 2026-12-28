@@ -1,0 +1,5 @@
+{
+  "name": "HITL Approval Card",
+  "description": "Universal HITL pop-up for OpenCode Web: inspect locked and editable fields, comment, approve, reject or adjust pending approvals from hitl-core.",
+  "script": "./web/hitl-card.js"
+}
